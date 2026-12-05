@@ -1,0 +1,10 @@
+{
+    "model": "Naive Bayes",
+    "experiment": "E1",
+    "parameters": "alpha=0.1",
+    "validation_f1": 0.7820675158175159,
+    "accuracy": 0.78125,
+    "precision_macro": 0.8137626262626263,
+    "recall_macro": 0.78125,
+    "f1_macro": 0.7705753353973168
+}

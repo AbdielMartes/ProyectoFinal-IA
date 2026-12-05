@@ -1,0 +1,161 @@
+label,requirement,category
+PE,The product shall provide Asynchronous Messaging.The product shall provide asynchronous messaging to enable parallel processing and reduce the overhead in communications,Rendimiento
+PE,The system shall refresh the display every 60 seconds.,Rendimiento
+US,The system shall be easy to use by callers and supervisors. Callers and supervisors must be able to accomplish any system task within 2 minutes.,Usabilidad
+SE,Only authorized personnel can access customer records in the database.,Seguridad
+PE,On a 56k connection the system response time for all operations must be no more than 6 seconds 90% of the time.,Rendimiento
+F,The realtor shall be able to retrieve a map showing property locations for a specified area,Funcional
+PE,System shall let administrator de-activate a customer account in under 1 minute. Customer will no longer be able to access the website.,Rendimiento
+SE,Only collision estimators shall search for recycled parts. Users without the collision estimator role shall not have access to the search for recycled parts.,Seguridad
+PE,The product shall synchronize with the office system every hour.,Rendimiento
+US,The product shall increase productivity of Collision Estimators. 80% of the Collision Estimators shall agree their productivity has increase within 1 month of using the product.,Usabilidad
+F,The product shall allow an organizer to invite other employees to meetings.,Funcional
+PE,The Disputes application shall support 350 concurrent users without any degradation of performance in the application.,Rendimiento
+F,The system shall allow modification of the display.,Funcional
+SE,The system shall notify customers of changes to its information policy.,Seguridad
+F,The product shall store new conference rooms.,Funcional
+F,The product shall allow the player to position ships diagonally on their grid,Funcional
+US,An anonymous survey will show that 95% of customers are comfortable using and purchasing pre-paid cards after a month of using the system.,Usabilidad
+US,The system shall be easy to use by the Program Administrators/Nursing Staff Members.,Usabilidad
+PE,The product shall produce search results in an acceptable time,Rendimiento
+F,For each shot the product shall mark the shot as a hit or miss on the offensive grid of the offensive player.,Funcional
+SE,Only registered realtors shall be able to access the system.,Seguridad
+F,The product shall record all the equipment that has been reserved.,Funcional
+F,The product shall prevent the player from overlapping ships on their grid.,Funcional
+F,Once a game is initiated the product shall display a defensive grid to each player,Funcional
+F,The product will record meeting acknowledgements.,Funcional
+US,2 out of 3 Program Administrators/Nursing Staff Members shall successfully be able to use the system to manage the scheduling of classes and clinicals.,Usabilidad
+PE,Izogn Administrator must be able to update the category listings on the website within 2 minutes.,Rendimiento
+SE,The product shall free of computer viruses.,Seguridad
+US,The product shall be easy to use. 90% of users will be able to successfully reserve a conference room within 5 minutes of product use.,Usabilidad
+PE,The product shall able to handle a large number of games simultaneously.,Rendimiento
+US,The product shall be easy to use by Adjusters and Collision Estimators. 95% of Adjusters and Collision Estimators shall find the product easy to use.,Usabilidad
+SE,Only adjusters with a supervisor role can update preferred repair facility ratings. Users without the supervisor role cannot access the repair facility ratings.,Seguridad
+SE,Dr Susan Poslusny and Dr Julie Donalek are the only people who shall have access to students� personal information.,Seguridad
+PE,The product shall respond fast to keep up-to-date data in the display.,Rendimiento
+F,The product will update existing room equipment.,Funcional
+US,The WCS system shall use appropriate nomenclature and terminology as defined by the Corporate Community Grants organization. All interfaces and reports will undergo usability tests by CCR users.,Usabilidad
+SE,The system shall have basic data integrity checking to reduce the possibility of incorrect or invalid data being introduced.,Seguridad
+SE,The product shall ensure that only supervisors can view schedule of all callers.The product must ensure that supervisors are allowed to access advertise empty time slots.,Seguridad
+SE,The system shall reveal private information only in compliance with the organization�s information policy.,Seguridad
+PE,System shall let existing customers log into the website with their email address and password in under 5 seconds.,Rendimiento
+F,Product formulas shall allow use of semi-products which have own formulas.,Funcional
+US,The system shall be used by realtors with no training.,Usabilidad
+PE,The CMA report shall be returned no later 60 seconds after the user has entered the CMA report criteria.,Rendimiento
+PE,The product shall provide Multi-threading and Load Balancing.The product shall provide multi-threading technology as well as load balancing to overcome data load spikes and traffic.,Rendimiento
+US,A user shall be able to use the system without instruction after a short amount of time. After one use a user should understand and remember 90% of the system usage and navigation.,Usabilidad
+F,The leads washing functionality will store any potential lead duplicates returned by the enterprise system.,Funcional
+PE,The application shall be able to complete every user transaction within one fourth of a second of receiving the request over the network.,Rendimiento
+F,The System shall generate Inventory Quantity Adjustment document based on product daily sales data and product formulas.,Funcional
+US,Users shall be able to view at least 25 NFL player statistics and points on each page.,Usabilidad
+SE,The product shall ensure that only supervisors can advertise empty time slots.The product must ensure that supervisors are allowed to access advertise empty time slots.,Seguridad
+PE,The search results shall be returned no later 30 seconds after the user has entered the search criteria,Rendimiento
+F,The vehicle location shall include street address city state and zipcode,Funcional
+SE,A customer can only stream a movie if they purchased it and are within the 2 day viewing period.,Seguridad
+PE,The preferred repair facility ratings shall be saved within 5 seconds. The save shall occur within 5 seconds.,Rendimiento
+F,PME Subsystem shall allow building product menus based on the list of products kept in the accounting system.,Funcional
+F,The Disputes System must provide a confirmation to the user upon the creation of a chargeback request. The confirmation must contain the following information; the dispute case number the type of chargeback requested (pending or immediate) and the date that the merchant response is due.,Funcional
+SE,Only adjusters can request recycled parts audit reports. No users without an adjuster role shall request recycled parts audits.,Seguridad
+US,The product shall make the users want to use it. 80% of the users surveyed report they are regularly using the product after the first 2 weeks post-launch.,Usabilidad
+US,The product shall conform to the Americans with Disabilities Act.,Usabilidad
+SE,One insurance company shall not be able to view another insurance companys claim data.,Seguridad
+F,When the hit results in sinking a ship the product shall mark the ship as sunk on the defensive grid of the defensive player.,Funcional
+US,The system shall be intuitive and self explanatory.,Usabilidad
+F,The product shall have the ability to send meeting reminders to employees.,Funcional
+US,The product shall allow for customization of start page and views preferences.,Usabilidad
+US,Rreports must be easy to generate. eports must be generated within one button click and exported within one button click (after selecting the report),Usabilidad
+SE,The WCS system shall not allow automatic logins by any user. Cookies containing WCS login information about a user will not be stored on a user�s computer.,Seguridad
+F,If the shot was marked as a miss the product shall change the status of the defensive player to offensive,Funcional
+PE,The recycled parts audit report shall be returned to the user within 10 seconds. The audit report shall be returned within 10 seconds.,Rendimiento
+PE,The product shall generate a CMA report in an acceptable time.,Rendimiento
+F,For each shot the product shall examine the defensive grid of the defensive player to determine whether the shot was a hit or miss.,Funcional
+PE,On a 112k connection or faster the system response time for all operations must be no more than 3 seconds 90% of the time.,Rendimiento
+PE,The response time shall be fast enough to maintain the flow of the game. The response time shall be no more than 2 seconds for 95% of responses and no more than 4% for the remaining responses.,Rendimiento
+SE,Only managers are able to perform search queries for reservations by user. 100% of all search queries for reservations by user shall be from logons of only management logons.,Seguridad
+SE,Only authorized personnel can access sales information.,Seguridad
+PE,System shall let the administrator add/remove categories on the website in under 5 minutes.,Rendimiento
+F,The product shall maintain a list of players.,Funcional
+SE,The product shall ensure that only supervisors can enter a caller�s schedule.The product must ensure that supervisors are allowed to access advertise empty time slots.,Seguridad
+PE,The product shall poll the system for messages every second.The product shall poll the system for new messages at a maximum of every 1 second.,Rendimiento
+F,For any systematic (non-user initiated) action that occurs on a case such as the disputes aging process a case activity will be generated. Upon the next logon the user that initiated the dispute case must be notified that a systematic action has occurred on the dispute case.,Funcional
+F,PME Subsystem shall allow keeping submenus within menus and products within submenus in a managed and persisted order.,Funcional
+PE,The search for recycled parts shall take no longer than 15 seconds. The search results shall be returned in under 15 seconds.,Rendimiento
+SE,The system shall protect private information in accordance with the organization�s information policy.,Seguridad
+F,Website shall allow the Izogn administrator to approve a review posted by a customer.,Funcional
+PE,The response shall be fast enough to avoid interrupting the user�s flow of thought. 90% of tasks shall complete within 5 seconds. 98% of tasks shall complete within 8 seconds.,Rendimiento
+US,Users shall be able to reach the �add� �drop� and �trade player� pages with one click from the team owner�s page.,Usabilidad
+US,An anonymous survey will show that 70% of customers are comfortable purchasing streaming movies after 2 weeks using the website.,Usabilidad
+US,The system shall be easy to learn by callers and supervisors. Callers and supervisors shall learn how to use the system within 10 minutes.,Usabilidad
+SE,All customer information will be stored on a secure database accessible only to authorized personnel.,Seguridad
+US,The product shall allow for intuitive searching of available conference rooms.,Usabilidad
+SE,Only authorized users shall have access to students� personal information.,Seguridad
+SE,The system shall only be accessed by authorized Corporate Community Grants (CCR) employees. Users must be authenticated using their IBM intranet user name and password.,Seguridad
+F,Website must be able to support free trial periods with various parameters set by the Izogn Manager.,Funcional
+US,The verbiage used within the system shall be consistent with Standard English and the terminology of the national Nursing Community.,Usabilidad
+PE,The product shall provide Dynamic Change Support and Transparent resource addition.The product shall support Transparent Resource addition and Dynamic Change support to provide scalability and avoid service interruptions of more than 1 day.,Rendimiento
+US,The product shall provide Error Tracking Services.The product shall help the System Administrators and DBAs to resolve transaction errors 99% of the time.,Usabilidad
+SE,Only authorized user shall access the RFS system. ONLY users that exist in the UAS system with the RFS system assigned to their role(s) shall access the RFS system and use it.,Seguridad
+US,The product shall be available to players who understand English Spanish and French. The product shall allow the user to select the language upon accessing the product.,Usabilidad
+US,The product shall be intuitive and self-explanatory. Nine out ten users shall be able to successfully complete a game with no training.,Usabilidad
+US,The product shall be easy for customers with novice skills on the Internet to purchase and watch streaming movies. Customers should be able to purchase and watch a pre-determined movie in under 3 minutes.,Usabilidad
+SE,The product shall information Security. The product shall enable privacy by encryption WS-Security and Integrity Checking.,Seguridad
+F,The Disputes System must allow the users to select disputable transactions (based on the age of the transaction) from a user interface and initiate a dispute (ticket retrieval request or chargeback notification) on the selected transaction.,Funcional
+US,The website will provide a help section with answers and solutions to common problems.,Usabilidad
+US,Users shall feel satisfied using the product. 85% of all users will be satisfied with the product.,Usabilidad
+SE,The product shall have the ability to receive automatic software updates as new threats emerge. 100% of customers will be able to receive automatic software updates transmitted to the installed product.,Seguridad
+F,Formula substitutionary ingredients shall be kept in persisted order,Funcional
+PE,System shall let administrators generate unique pre-paid pins in under 2 minutes and generate an Excel file with the generated PINs.,Rendimiento
+SE,The website shall protect itself from intentional abuse and notify the administrator at all occurrences.,Seguridad
+F,The product shall allow a player to initiate a game by selecting another available player from the list of players.,Funcional
+SE,Every user of the system shall be authenticated and authorized.,Seguridad
+F,The leads washing functionality will return the lead data supplied to the vendor along with the reason of rejection.,Funcional
+SE,The System shall maintain consistent security. Any changes in user passwords and/or permissions should take affect in all parts of the System.,Seguridad
+SE,The product shall prevent the input of malicious data. The product and/or adjacent hardware/software systems� data shall remain 100% uncorrupted each time malicious data is input into the product.,Seguridad
+US,If projected the data must be readable. On a 10x10 projection screen 90% of viewers must be able to read Event / Activity data from a viewing distance of 30,Usabilidad
+PE,No lead evaluation will complete in a time period longer than 25 seconds for 97% of all leads processed.,Rendimiento
+PE,The System shall allow for a minimum of 6 users to work at the same time.,Rendimiento
+PE,System shall let customers register on the website as a �unlimited movie subscriber� user in under 10 minutes.,Rendimiento
+US,The product shall be translated into foreign languages other than the target market countries� languages in future releases. For each emerging target market it shall take no more than 5 days to configure the product for that market�s language.,Usabilidad
+US,90% of untrained realtors shall be able to install the product on their device without printed instructions,Usabilidad
+PE,The product shall protect the identity of the players. The product shall provide players no access to information that might reveal the identity of another player.,Rendimiento
+F,The Disputes System shall accurately provide a list of possible reason codes for a given transaction. The list of possible reason codes must be derived based on the type of transaction and the industry that the merchant belongs to according to the business rules defined for the Disputes System.,Funcional
+PE,The process must fit within the processing time conditions set forth by the Auto Rep Assignment process in which a lead is assigned within 3 minutes of the total life cycle.,Rendimiento
+F,The user shall be able to get driving directions to a selected property,Funcional
+SE,All credit card information will be encrypted in the database.,Seguridad
+US,A new user must be able to be added to the system within 10 minutes. 90% of new users are able to log into the system within 10 minutes.,Usabilidad
+F,Product formula ingredients shall allow defining substitutionary ingredients.,Funcional
+F,Program Administrators and Nursing Staff Members shall be able to add a single student to a cohort,Funcional
+F,The estimator shall not apply recycled parts to the collision estimate if no available parts are returned.,Funcional
+SE,Fit Criterion: Dr Susan Poslusny and Karen Sysol are the only people who shall have access to the final class section scheduling for the system that interfaces with CampusConnect.,Seguridad
+US,The product shall be easy to learn by Adjusters and Collision Estimators. The product shall be learned with two days onsite training,Usabilidad
+US,An employee will be able to successfully use the product within a few minutes. After informally navigating the product for less than 15 minutes users shall be able to successfully setup meetings and reserve conference rooms.,Usabilidad
+SE,All credit card information will be secured on the server and only accessible by authorized Izogn administrators. Information will be encrypted in the database.,Seguridad
+SE,The product shall ensure that only company employees or external users with company-approved user IDs may have product access. 100% of all logons shall be by either company employees or external users with company-approved user IDs.,Seguridad
+PE,System shall let customers register on the website as a �pay as you go� user in under 5 minutes.,Rendimiento
+SE,The system shall use the organization�s standard virus protection software to help monitor threats to itself.,Seguridad
+US,The product shall allow the user to select a chosen language from one of the target market countries.,Usabilidad
+SE,Only authorized users shall have access to the portion of the system that interfaces with CampusConnect.,Seguridad
+SE,Only authorized users shall have access to clinical site information.,Seguridad
+PE,The search for the preferred repair facility shall take no longer than 8 seconds. The preferred repair facility is returned within 8 seconds,Rendimiento
+F,If the shot was marked as a miss the product shall change the status of the offensive player to defensive,Funcional
+SE,Only valid data shall be entered into the system. No invalid data shall be entered into the system.,Seguridad
+US,The product shall retain the customer�s buying preferences and information.,Usabilidad
+US,The system shall use symbols and words that are naturally understandable by the user community.,Usabilidad
+F,When the hit results in sinking a ship the product shall indicate the type of ship sunk on the defensive grid of the defensive player.,Funcional
+US,The system shall be intuitive to the Program Administrators/Nursing Staff Members.,Usabilidad
+F,The Disputes System shall allow the user to create or initiate a chargeback request. The system must prompt the user to enter the required information to initiate a chargeback request. The chargeback request results in a printed chargeback notification that is sent to merchant indicating that their account will be charged back if no proof is provided that the disputed transaction is valid.,Funcional
+SE,The product shall have security.The product shall provide authentication and authorization.,Seguridad
+US,All of the users shall be able to use the system after one day of training.,Usabilidad
+PE,System shall let administrator add/remove movies on the website in under 5 minutes. Entered movie information will be stored in the database and will now be available on the website.,Rendimiento
+PE,The system shall be responsive. At the DePaul TeleServices Center when a supervisor uses the system to view a callers schedule the system response time must be no more than 2 seconds 90% of the time and no more than 5 seconds the rest of the time.,Rendimiento
+PE,When purchasing a streaming movie or pre-paid card via credit card the processing time should have a maximum response time of 15 seconds.,Rendimiento
+PE,Staff members shall be able to complete a set of tasks in a timely manner.,Rendimiento
+SE,The product shall provide players no access to information that might reveal the identity of another player,Seguridad
+US,The number of mistakes noted by the students shall be decreased by 50% in the first year.,Usabilidad
+US,The system shall help the user avoid making mistakes while scheduling classes and clinicals for the nursing students.,Usabilidad
+F,The owner shall have free access to all of the streaming movies.,Funcional
+SE,The product shall ensure that it can only be accessed by authorized users. The product will be able to distinguish between authorized and unauthorized users in all access attempts,Seguridad
+PE,Izogn Administrator must be able to add new products to the website within 2 minutes.,Rendimiento
+F,The vendor will verify the invalid lead.,Funcional
+PE,Total lead cycle time must be completed in 5 minutes for 90% of lead volume between the business hours of 8AM CST to 8PM CST; then 3 minutes for 99% of lead volume during off business hours.,Rendimiento
+PE,Administrator shall be able to activate a pre-paid card via the Administration section in under 5 seconds.,Rendimiento

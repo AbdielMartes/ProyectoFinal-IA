@@ -6,16 +6,92 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-
-# ==========================================
-# CONFIGURACIÓN
-# ==========================================
-
 st.set_page_config(
     page_title="ReqClass AI",
-    page_icon="🧠",
-    layout="wide"
+    layout="wide",
+    initial_sidebar_state="expanded"
 )
+
+st.markdown("""
+<style>
+
+    /* Contenedor principal */
+    .block-container {
+        max-width: 1400px;
+        padding-top: 2.5rem;
+        padding-bottom: 3rem;
+    }
+
+    /* Barra lateral */
+    [data-testid="stSidebar"] {
+        background-color: #111827;
+        border-right: 1px solid #263244;
+    }
+
+    /* Tarjetas de métricas */
+    [data-testid="stMetric"] {
+        background-color: #151F32;
+        border: 1px solid #28354B;
+        padding: 22px;
+        border-radius: 12px;
+    }
+
+    [data-testid="stMetricLabel"] {
+        color: #94A3B8;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-weight: 600;
+    }
+
+    /* Encabezados */
+    h1, h2, h3 {
+        font-weight: 600 !important;
+        letter-spacing: -0.025em;
+    }
+
+    /* Botones */
+    .stButton > button {
+        border-radius: 8px;
+        min-height: 44px;
+        font-weight: 600;
+        transition: all 0.2s ease;
+    }
+
+    .stButton > button:hover {
+        transform: translateY(-1px);
+    }
+
+    /* Campos de texto */
+    .stTextArea textarea {
+        border-radius: 10px;
+        font-size: 15px;
+    }
+
+    /* Tablas */
+    [data-testid="stDataFrame"] {
+        border: 1px solid #28354B;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    /* Contenedores */
+    [data-testid="stVerticalBlockBorderWrapper"] {
+        border-radius: 12px;
+    }
+
+    /* Separadores */
+    hr {
+        border-color: #263244;
+    }
+
+    /* Ocultar pie de página predeterminado */
+    footer {
+        visibility: hidden;
+    }
+
+</style>
+""", unsafe_allow_html=True)
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -36,16 +112,12 @@ DESCRIPTIONS = {
 }
 
 ICONS = {
-    "Funcional": "⚙️",
-    "Seguridad": "🛡️",
-    "Rendimiento": "⚡",
-    "Usabilidad": "👥"
+    "Funcional": "️",
+    "Seguridad": "️",
+    "Rendimiento": "",
+    "Usabilidad": ""
 }
 
-
-# ==========================================
-# CARGA DE RECURSOS
-# ==========================================
 
 @st.cache_data
 def load_dataset():
@@ -78,15 +150,21 @@ def load_model(model_name):
     )
 
 
-# ==========================================
-# MENÚ LATERAL
-# ==========================================
 
-st.sidebar.title("🧠 ReqClass AI")
+st.sidebar.markdown("""
+    <div style="padding: 12px 0 20px 0;">
+        <h2 style="margin: 0;">ReqClass AI</h2>
+        <p style="
+            color: #94A3B8;
+            font-size: 13px;
+            margin-top: 5px;
+        ">
+            Software Requirements Classification
+        </p>
+    </div>
+""", unsafe_allow_html=True)
 
-st.sidebar.caption(
-    "Clasificación inteligente de requisitos de software"
-)
+st.sidebar.markdown("##### NAVEGACIÓN")
 
 page = st.sidebar.radio(
     "Navegación",
@@ -96,14 +174,21 @@ page = st.sidebar.radio(
         "Dataset",
         "Experimentos",
         "Evaluación"
-    ]
+    ],
+    label_visibility="collapsed"
 )
 
 st.sidebar.divider()
 
-st.sidebar.info(
-    "Proyecto académico de Inteligencia Artificial."
-)
+st.sidebar.markdown("##### INFORMACIÓN")
+
+st.sidebar.caption("Proyecto de Inteligencia Artificial")
+st.sidebar.caption("Aprendizaje automático supervisado")
+
+st.sidebar.divider()
+
+st.sidebar.caption("ReqClass AI · Versión 1.0")
+
 
 
 # ==========================================
@@ -112,7 +197,7 @@ st.sidebar.info(
 
 def show_home():
 
-    st.title("🧠 ReqClass AI")
+    st.title(" ReqClass AI")
 
     st.subheader(
         "Clasificación automática de requisitos de software"
@@ -173,9 +258,7 @@ def show_home():
 
         with columns[index % 2]:
             with st.container(border=True):
-                st.markdown(
-                    f"### {ICONS[category]} {category}"
-                )
+                st.markdown(f"### {category}")
                 st.write(description)
 
 
@@ -225,7 +308,7 @@ def show_classifier():
     if st.button(
         "Clasificar requisito",
         type="primary",
-        use_container_width=True
+        width="stretch"
     ):
 
         if not requirement.strip():
@@ -258,9 +341,7 @@ def show_classifier():
 
         st.subheader("Resultado de la clasificación")
 
-        st.success(
-            f"{ICONS[prediction]} {prediction}"
-        )
+        st.success(prediction)
 
         st.write(DESCRIPTIONS[prediction])
 
@@ -304,7 +385,7 @@ def show_classifier():
 
 def show_dataset():
 
-    st.title("📁 Exploración del dataset")
+    st.title("Exploración del dataset")
 
     df = load_dataset()
 
@@ -349,7 +430,7 @@ def show_dataset():
 
     st.dataframe(
         filtered_df,
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -371,7 +452,7 @@ def show_dataset():
 
 def show_experiments():
 
-    st.title("🧪 Resultados experimentales")
+    st.title("Resultados experimentales")
 
     df = load_experiments()
 
@@ -382,7 +463,7 @@ def show_experiments():
 
     st.dataframe(
         df.round(4),
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -420,7 +501,7 @@ def show_experiments():
 
 def show_evaluation():
 
-    st.title("📊 Evaluación de modelos")
+    st.title("Evaluación de modelos")
 
     metrics = load_metrics()
 
@@ -431,7 +512,7 @@ def show_evaluation():
 
     st.dataframe(
         metrics.round(4),
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -486,7 +567,7 @@ def show_evaluation():
 
     st.dataframe(
         report.round(4),
-        use_container_width=True
+        width="stretch"
     )
 
 
